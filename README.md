@@ -90,6 +90,8 @@ Browse the public classes and methods in the [Python SDK API reference](https://
 pip install -U assemblyai
 ```
 
+Requires Python 3.9 or newer. On Python 3.8, install `assemblyai==0.37.0`: releases 0.38.0 through 1.10.15 declare 3.8 support but fail on import.
+
 Upgrading from 0.x? See the [**1.0 migration guide**](MIGRATION.md) for the breaking changes (LeMUR and the audio-capture extras were removed) and the recommended patterns going forward.
 
 ## Examples
